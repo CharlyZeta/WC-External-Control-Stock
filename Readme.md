@@ -4,7 +4,8 @@
   <img src="docs/images/stockdual_banner.jpg" alt="StockDual Banner" width="100%" />
 </p>
 
-[![Java](https://img.shields.io/badge/Java%2025-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://openjdk.org/)
+[![CI](https://github.com/CharlyZeta/WC-External-Control-Stock/actions/workflows/ci.yml/badge.svg)](https://github.com/CharlyZeta/WC-External-Control-Stock/actions/workflows/ci.yml)
+[![Java](https://img.shields.io/badge/Java%2021-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://openjdk.org/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot%203.4.2-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
 [![Vaadin](https://img.shields.io/badge/Vaadin%2024.6.4-00B4F0?style=for-the-badge&logo=vaadin&logoColor=white)](https://vaadin.com/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL%2016-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
@@ -28,7 +29,7 @@ Diseñado bajo rigurosos patrones de desarrollo corporativo, **StockDual** actú
 
 ## ⚙️ Stack Tecnológico Detallado
 
-*   **Lenguaje & JDK**: **Java 25 (Amazon Corretto)**. Aprovechamiento de características modernas del lenguaje (virtual threads para tareas de fondo, pattern matching y records optimizados).
+*   **Lenguaje & JDK**: **Java 21** (target de compilación e imagen Docker; también corre sobre JDK 25). Aprovechamiento de características modernas del lenguaje (virtual threads para tareas de fondo, pattern matching y records optimizados).
 *   **Framework Core**: **Spring Boot 3.4.2**
     *   *Spring Data JPA*: Para la capa de acceso a datos, implementando `@EntityGraph` para evitar el problema de consultas N+1 y optimizar las transacciones.
     *   *Spring Security*: Autenticación robusta basada en Spring Security para control de accesos de administradores y operarios.

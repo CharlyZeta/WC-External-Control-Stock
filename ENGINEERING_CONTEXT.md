@@ -6,7 +6,7 @@
 **Target Audience**: Businesses requiring robust inventory control across multiple locations (Local, Depósito, Galpón) and a physical POS, synchronized with an online WooCommerce store.
 
 ## 2. Technology Stack
-- **Languages**: Java 25 (Amazon Corretto), SQL.
+- **Languages**: Java 21 (compile target and Docker image), SQL.
 - **Framework**: Spring Boot 3.4.2 (Web, Data JPA, Security, Validation).
 - **UI Framework**: Vaadin Flow 24.6 (Java-only frontend, Server-side rendering).
 - **Database**: PostgreSQL 16 (Dockerized, Port 5433).
